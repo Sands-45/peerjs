@@ -197,7 +197,7 @@
 		"@swc/jest": "^0.2.24",
 		"@types/jasmine": "^4.3.4",
 		"@wdio/browserstack-service": "^8.11.2",
-		"@wdio/cli": "^8.11.2",
+		"@wdio/cli": "^9.27.2",
 		"@wdio/globals": "^8.11.2",
 		"@wdio/jasmine-framework": "^8.11.2",
 		"@wdio/local-runner": "^8.11.2",
